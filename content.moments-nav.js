@@ -231,6 +231,22 @@ window.DUO = {
       }
     },
     {
+      "id": "mental-math-1",
+      "language": "zh",
+      "category": "ai-avatars",
+      "width": 576,
+      "height": 768,
+      "duration": 18.75,
+      "en": {
+        "title": "Quick mental math",
+        "description": "The caller asks a series of quick math questions, starting with the sine of 30 degrees."
+      },
+      "zh": {
+        "title": "心算快问快答",
+        "description": "从三十度的正弦值开始，来电者接连抛出几道心算题。"
+      }
+    },
+    {
       "id": "seaside-english",
       "language": "mul",
       "category": "ai-avatars",
@@ -276,22 +292,6 @@ window.DUO = {
       "zh": {
         "title": "头发有点乱，还挺适合你",
         "description": "她先打趣来电者的头发有点乱，接着又夸这个发型让他看起来很精神。"
-      }
-    },
-    {
-      "id": "mental-math-1",
-      "language": "zh",
-      "category": "ai-avatars",
-      "width": 576,
-      "height": 768,
-      "duration": 18.75,
-      "en": {
-        "title": "Quick mental math",
-        "description": "The caller asks a series of quick math questions, starting with the sine of 30 degrees."
-      },
-      "zh": {
-        "title": "心算快问快答",
-        "description": "从三十度的正弦值开始，来电者接连抛出几道心算题。"
       }
     },
     {
@@ -704,7 +704,7 @@ window.DUO = {
   "conversationCategories": [
     {
       "id": "ai-avatars",
-      "label": "AI avatars",
+      "label": "Human",
       "labelZh": "AI 角色"
     },
     {
